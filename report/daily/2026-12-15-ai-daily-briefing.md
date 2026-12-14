@@ -27,8 +27,8 @@
 ### 발행일 및 출처
 
 1. 최초 공개: 2026년 12월 14일 21:28 한국시간으로 확인되며, 공식 문서는 12월 14일자로 게시.
-2. 원문: [DeepSeek API Docs](https://api-docs.deepseek.com/news/news261214/), [DeepSeek 변경 기록](https://api-docs.deepseek.com/news/news261214/).
-3. 교차확인: [DeepSeek 공식 변경 기록 검색 결과](https://api-docs.deepseek.com/quick_start/pricing/), 공개 가중치 링크는 원문 내 Hugging Face 저장소 참조.
+2. 원문: [DeepSeek API Docs](https://api-docs.deepseek.com/news/news261214/), [Hugging Face 공개 가중치](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214).
+3. 교차확인: [Vercel AI Gateway 변경 기록](https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway).
 
 ## 2. 구글, 한국 포함 4개국에 ‘Gemini agent’ 무료 출시
 
