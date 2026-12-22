@@ -134,7 +134,7 @@
 
 #### 발행일 및 출처
 
-1. 최초 발표·보도는 2026년 12월 22일 19:49:42(한국시간).
+1. 최초 보도는 2026년 12월 22일 19:28(한국시간)이며, 영어판 보도는 같은 날 19:49:42(한국시간).
 2. 원문: [Reuters, Japan plans curbs on overseas access to data centre computing power](https://www.reuters.com/technology/japan-plans-curbs-overseas-access-data-centre-computing-power-2026-12-22/).
 3. 교차검증: [Reuters 일본어판](https://www.gaitameonline.com/reuters/outdir/20261222nRTROPT20261222102857KBN3XR12L.html).
 
